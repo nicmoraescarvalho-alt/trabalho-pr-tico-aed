@@ -1,0 +1,241 @@
+/* =================================
+   VISUAL GERAL
+================================= */
+
+body {
+  background-color: #ffffff;
+  color: #40383d;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+#quarto-content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+main.content {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 20px 35px 50px;
+}
+
+/* =================================
+   TÍTULO E SUBTÍTULO
+================================= */
+
+h1.title {
+  color: #702b48;
+  font-size: 2.5rem;
+  font-weight: 750;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #956477;
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.author {
+  color: #76666e;
+}
+
+/* =================================
+   TÍTULOS DAS SEÇÕES
+================================= */
+
+h1:not(.title) {
+  color: #702b48;
+  font-size: 1.9rem;
+  font-weight: 700;
+  border-bottom: 2px solid #702b48;
+  padding-bottom: 12px;
+  margin-top: 45px;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #782b49;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 38px;
+  margin-bottom: 22px;
+}
+
+h3 {
+  color: #956078;
+  font-size: 1.2rem;
+  font-weight: 650;
+  margin-top: 28px;
+  margin-bottom: 15px;
+}
+
+/* =================================
+   TEXTOS
+================================= */
+
+p {
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+strong {
+  color: #702b48;
+}
+
+/* =================================
+   LINKS
+================================= */
+
+a {
+  color: #a13d65;
+}
+
+a:hover {
+  color: #702b48;
+}
+
+/* =================================
+   TABELAS — VISUAL CLEAN
+================================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 28px auto;
+  font-size: 0.95rem;
+  color: #40383d;
+}
+
+th {
+  background-color: #ffffff;
+  color: #40383d;
+  font-weight: 700;
+  border-bottom: 2px solid #ded9dc;
+}
+
+td, th {
+  padding: 11px 14px;
+  border: 1px solid #e8e4e6;
+}
+
+tr:nth-child(even) {
+  background-color: #f7f6f7;
+}
+
+tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+/* =================================
+   GRÁFICOS E FIGURAS
+================================= */
+
+.figure {
+  text-align: center;
+  margin: 35px auto;
+}
+
+.figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  color: #796b72;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+/* =================================
+   CÓDIGOS
+================================= */
+
+pre {
+  background-color: #f7f5f6;
+  border: 1px solid #e8e4e6;
+  border-radius: 8px;
+  padding: 16px;
+  font-size: 0.9rem;
+}
+
+code {
+  color: #873d5c;
+}
+
+/* =================================
+   SUMÁRIO LATERAL
+================================= */
+
+.sidebar {
+  background-color: #ffffff;
+}
+
+.sidebar-title {
+  color: #702b48;
+  font-weight: 700;
+}
+
+.sidebar a {
+  color: #6e5962;
+}
+
+.sidebar a:hover {
+  color: #a13d65;
+}
+
+/* =================================
+   CÓDIGOS RECOLHÍVEIS
+================================= */
+
+details {
+  margin-bottom: 20px;
+}
+
+summary {
+  color: #873d5c;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =================================
+   ESPAÇAMENTO
+================================= */
+
+section {
+  margin-bottom: 35px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #e8e4e6;
+  margin: 35px 0;
+}
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 768px) {
+  main.content {
+    padding: 15px;
+  }
+
+  h1.title {
+    font-size: 2rem;
+  }
+
+  h1:not(.title) {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  table {
+    font-size: 0.85rem;
+  }
+}
