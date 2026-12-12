@@ -1,7 +1,10 @@
 ---
 title: "Desempenho escolar em Língua Portuguesa"
 subtitle: "Um relatório sobre as características dos estudantes de Língua Portuguesa e seus resultados"
-author: "David Walker Vieira de Castro, Emily da Costa Lazameth Diniz, Nycolly Sofia Moraes de Carvalho"
+author:
+  - name: "David Walker Vieira de Castro"
+  - name: "Emily da Costa Lazameth Diniz"
+  - name: "Nycolly Sofia Moraes de Carvalho"
 format:
   html:
     theme: cosmo
