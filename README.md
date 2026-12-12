@@ -26,7 +26,6 @@ Foi utilizado o conjunto de dados `student-por.csv`, que contém informações s
 - `relatório.Rproj`: arquivo de projeto do RStudio.
 
 ## Autores
-
-- David Walker
-- Emily Diniz
-- Nycolly Carvalho
+- David Walker Vieira de Castro
+- Emily da Costa Lazameth Diniz
+- Nycolly Sofia Moraes de Carvalho
