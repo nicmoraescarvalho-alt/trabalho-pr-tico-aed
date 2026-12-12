@@ -253,7 +253,7 @@ knitr::kable(
 ```
 
 ## Distribuições condicionais 
-Para comparar a composição dos estudantes segundo o tipo de residência em cada escola, foram calculados os percentuais condicionais por linha.Sendo possível observar a proporção de estudantes que residem em áreas urbanas e rurais dentro de cada instituição.
+Para comparar a composição dos estudantes segundo o tipo de residência em cada escola, foram calculados os percentuais condicionais por linha, sendo possível observar a proporção de estudantes que residem em áreas urbanas e rurais dentro de cada instituição.
 ```{r}
 # Cálculo dos percentuais por escola
 percentuais <- prop.table(
@@ -661,7 +661,7 @@ Como limitação, destaca-se que a análise foi realizada com base em um único 
 
 # Declaração de uso de Inteligência Artificial
 
-Durante a elaboração deste trabalho, foi utilizada a ferramenta de Inteligência Artificial Claude como apoio ao desenvolvimento das análises estatísticas e à elaboração do relatório, auxiliando na construção de códigos em R, na análise de correlações e na exploração multivariada dos dados. Também foi utilizada como apoio à formatação e a organização visual do relatório em HTML. 
+Durante a elaboração deste trabalho, foi utilizada a ferramenta de Inteligência Artificial Claude como apoio ao desenvolvimento das análises estatísticas e à elaboração do relatório, auxiliando na construção de códigos em R, na análise de correlações e na exploração multivariada dos dados. Também foi utilizada como apoio à formatação e à organização visual do relatório em HTML. 
 
 Alguns exemplos de comandos enviados à ferramenta foram:
 
