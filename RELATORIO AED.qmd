@@ -15,10 +15,14 @@ format:
     number-sections: true
     code-fold: true
     code-summary: "Mostrar código"
-    code-tools: true
+    code-tools: false
     embed-resources: true
     smooth-scroll: true
     page-layout: article
+    
+    
+execute:
+   echo: false
 editor: source
 ---
 # Introdução
